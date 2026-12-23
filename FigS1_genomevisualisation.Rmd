@@ -5,13 +5,13 @@ date: "2026-05-07"
 ---
 
 Code written by Google Gemini and then modified by me.
-ERG11context_combined.csv manually taken from the relevant gff files, themselves created using Reform.
+FigS1_ERG11genomecontext.csv manually taken from the relevant gff files, themselves created using Reform.
 
 ```{r inputs}
 library(ggplot2)
 library(gggenes)
 
-data <- read.csv("ERG11context_combined.csv")
+data <- read.csv("FigS1_ERG11genomecontext.csv")
 ```
 
 ```{r setup}

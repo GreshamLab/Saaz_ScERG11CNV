@@ -6,7 +6,7 @@ output: html_document
 ---
 
 Dose-response curves for IC50 calculation adapted from Babrham Bioinformatics tutorial: https://www.youtube.com/watch?v=yZRvzYsWqJw
-Made after "All_growthcurve_output_Oct1_2026". 
+Made after "Fig3_allgrowthoutputs". 
 Outlier batch J9 is already removed.
 Changes made to input file (addition of replicates column) to accommodate dose-response code.
 NOTE - APR 2025 - figures modified to only look at control strains.
@@ -22,7 +22,7 @@ library(drc)
 library(tidyverse)
 library(broom)
 
-All_growthcurve_output = read_excel("All_growthcurve_output_Oct1_2026.xlsx")
+All_growthcurve_output = read_excel("Fig3_allgrowthoutputs.xlsx")
 ```
 
 

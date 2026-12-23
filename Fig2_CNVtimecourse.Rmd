@@ -22,15 +22,15 @@ source("plotprocessing_passage.R")
 Load each tab of my excel sheet.
 
 ```{r load_data}
-Jun12_30C=read_excel("Apr2025_allruns.xlsx",sheet="30C_June12")
+Jun12_30C=read_excel("Fig2_CNVtimecourse.xlsx",sheet="30C_June12")
 
-Dec22_30C=read_excel("Apr2025_allruns.xlsx",sheet="30C_Dec22")
+Dec22_30C=read_excel("Fig2_CNVtimecourse.xlsx",sheet="30C_Dec22")
 
-Nov1_34C=read_excel("Apr2025_allruns.xlsx",sheet="34C_Nov1")
+Nov1_34C=read_excel("Fig2_CNVtimecourse.xlsx",sheet="34C_Nov1")
 
-Sep20_37C=read_excel("Apr2025_allruns.xlsx",sheet="37C_Sep20")
+Sep20_37C=read_excel("Fig2_CNVtimecourse.xlsx",sheet="37C_Sep20")
 
-Dec22_37C=read_excel("Apr2025_allruns.xlsx",sheet="37C_Dec22")
+Dec22_37C=read_excel("Fig2_CNVtimecourse.xlsx",sheet="37C_Dec22")
 ```
 
 Data processing: making plottable dataframes using melt from reshape, adding a column of "genotype" to allow grouping of lines by genotype. All of this is done within a script.

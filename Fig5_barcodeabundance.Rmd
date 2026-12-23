@@ -54,7 +54,7 @@ library(tidyverse)
 
 From this table we can see the first three columns of the count files have information for **Barcode**, its associated **ORF** and **Gene**. The other columns are different samples collected at different time points. 
 ```{r}
-merged_barcode_counts <- read.table("../data/Barcode_counts", quote="\"", comment.char="")
+merged_barcode_counts <- read.table("../data/Fig5_barcode_counts", quote="\"", comment.char="")
 
 str(merged_barcode_counts)
 head(merged_barcode_counts)

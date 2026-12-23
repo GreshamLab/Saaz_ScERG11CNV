@@ -12,7 +12,7 @@ library(forcats)
 library(tidyverse)
 library(lme4)
 
-All_growthcurve_output = read_excel("All_growthcurve_output_Oct1_2026.xlsx")
+All_growthcurve_output = read_excel("Fig3_allgrowthoutputs.xlsx")
 ```
 
 Overview plot- all data, all FLC concs, all strains. Then repeat this by removing the FLC concs at extremes (FLC 2/4 and FLC 128/256), for which not all strains have data. Finally repeat this by removing the June 9 which had strange control values. Finally show this but separated only by control vs CNV.

@@ -17,7 +17,7 @@ library(readxl)
 library(forcats)
 library(tidyverse)
 
-All_growthcurve_output = read_excel("Control_growthcurve_output_2026Jan9.xlsx")
+All_growthcurve_output = read_excel("Fig1_controlgrowthoutputs.xlsx")
 ```
 
 
