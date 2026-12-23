@@ -13,7 +13,7 @@ This repository contains R code, analysis scripts, and supporting data for resea
 | `Fig1_controlgrowth_heatmap.Rmd` | Fig. 1C | Analysis of control strains growth | `Fig1_controlgrowthoutputs.xlsx` |
 | `Fig2_CNVtimecourse.Rmd` | Fig. 2, S2 | CNV evolution timecourse visualization from gating data | `Fig2_CNVtimecourse.xlsx` |
 | `Fig3_growthrates.Rmd` | Fig. 3, S4 | Growth rate comparison between CNV and control strains | `Fig3_allgrowthoutputs.xlsx` |
-|`Fig5_barcodeabundance.Rmd` | Fig. 5 | Analysing Bar-seq data | `Fig5_barcode_counts` |
+|`Fig5_barcodeabundance.Rmd` | Fig. 5 | Analysing Bar-seq data | `Fig5_barcode_counts`, `GCF_000146045.2_R64_annotation.xlsx` |
 |`evo_simulations.ipynb` | Fig. 7, S8 | Evolutionary simulations | none |
 | `FigS3_doseresponseIC50.Rmd` | Fig. S3 | IC50 estimation from control strain dose-response data | `Fig3_allgrowthoutputs.xlsx` |
 
