@@ -24,7 +24,7 @@ The perbase.txt files used as input for some of these codes are ~250MB in size a
 | Script | Figure(s) | Description | Input Data |
 |--------|-----------|-------------|------------|
 | `FigS1_genomevisualisation.Rmd` | Fig. S1 | Visualising the genomic context at the native ERG11 locus on Chr VIII and the GAP1 locus on Chr XI | `FigS1_ERG11genomecontext.csv` |
-| `Fig4_depth_visualisation.Rmd` | Fig. 4, 6B | Genome-wide read depth visualization: ancestral strain vs. CNV strain | perbase files |
+| `Fig4_depthvisualisation.Rmd` | Fig. 4, 6B | Genome-wide read depth visualization: ancestral strain vs. CNV strain | perbase files |
 | `FigS5_perbasecomparison_allcond.Rmd` | Fig. S5, S6, S7 | Genome-wide read depth of representative strains | perbase files |
 
 ### Example and Utility Scripts
