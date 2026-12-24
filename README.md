@@ -37,16 +37,6 @@ The perbase.txt files used as input for some of these codes are ~250MB in size a
 | `quantify_pipeline_2.R` | Extracting barcode count data from sequencing files |
 | `shared_mutations_analysis.Rmd` | Combines SNPs of all CNV strains and removes those found in the ancestral strain. Requires all .vcf files in /StrainSNPs |
 
-## Data Files
-
-The repository includes the following input datasets:
-- `Fig1_controlgrowthoutputs.xlsx` — Control strain growth curve data across all temperatures
-- `Fig3_allgrowthoutputs.xlsx` — Growth curve data for CNV and control strains at 30C
-- `All_growthcurve_output-Aug6.xlsx` — Dose-response growth curve data
-- `Fig2_CNVtimecourse.xlsx` — Gating data for CNV evolution timecourse
-- `Apr29_meta.csv`, `Apr29_growth.csv` — Example batch growth data
-- `yeti_collection.csv` - Strain information for barcoded YETI strains
-
 ## Requirements
 
 - **Language**: R, Python
